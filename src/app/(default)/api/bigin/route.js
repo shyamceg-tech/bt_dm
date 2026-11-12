@@ -151,7 +151,10 @@ function buildDescription(body) {
   if (body.gAdsAdGroup) parts.push(`Ad group: ${body.gAdsAdGroup}`);
   if (body.gAdsKeyword) parts.push(`Keyword: ${body.gAdsKeyword}`);
   if (body.matchType) parts.push(`Match: ${body.matchType}`);
-  if (body.gclid) parts.push(`GCLID: ${body.gclid}`);
+  /* Bigin keeps one click-id field, so it still gets whichever exists — as it
+     did before the CRM started taking gclid / gbraid / wbraid separately. */
+  const clickId = body.gclid || body.gbraid || body.wbraid;
+  if (clickId) parts.push(`GCLID: ${clickId}`);
   if (body.meetScheduled && body.meetDateTime) {
     parts.push(`Google Meet booked: ${body.meetDateTime}`);
     if (body.meetLink) parts.push(`Meet link: ${body.meetLink}`);
@@ -207,6 +210,9 @@ export async function POST(req) {
         Center: body.center || "",
         Description: buildDescription(body),
       };
+      /* The optional email from the details step. Only when given, so an
+         update without one never blanks an address Bigin already holds. */
+      if (body.email) updateRecord.Email = body.email;
       /* Re-assert the site (Indiranagar/Hoodi) in case the create POST missed
          it; harmless when it already matches. Only when present, so we never
          blank it. */
@@ -312,7 +318,7 @@ export async function POST(req) {
       record.Campaign_Name = body.gAdsCampaign || "";
       record.Ad_Group_Name = body.gAdsAdGroup || "";
       record.Keyword = body.gAdsKeyword || "";
-      record.GCLID = body.gclid || "";
+      record.GCLID = body.gclid || body.gbraid || body.wbraid || "";
     }
 
     const payload = { data: [record] };

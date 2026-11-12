@@ -8,11 +8,15 @@
  * this pop-up only *enriches* the existing record via an UPDATE — it never
  * creates a duplicate, and abandoning it loses nothing.
  *
- * Three fields, per the brief:
+ * Four fields, per the brief:
  *   a) Online or Offline
  *   b) If Offline → "Select Center" (Indiranagar / Hoodi / Bannerghatta Road)
  *   c) Preferred Date & Time for a call (dates exclude Sundays; times 10 AM–6 PM
  *      in 15-min steps, AM/PM)
+ *   d) Email, optional. Asked here rather than on the first form because the
+ *      lead is already saved by now — an extra field cannot cost us the lead.
+ *      The CRM uses it (hashed) in the Google Ads conversion upload, which is
+ *      how Smart Bidding learns which clicks become students.
  */
 
 import { useId, useMemo, useState } from 'react';
@@ -32,6 +36,7 @@ export default function LeadDetailsForm({ lead, onComplete }) {
   const centerId = useId();
   const dateId = useId();
   const timeId = useId();
+  const emailId = useId();
 
   const dateOptions = useMemo(() => getDateOptions(12, true), []);
   const timeOptions = useMemo(() => getTimeOptions(10, 18, 15), []);
@@ -40,13 +45,18 @@ export default function LeadDetailsForm({ lead, onComplete }) {
   const [center, setCenter] = useState('');
   const [date, setDate] = useState('');
   const [time, setTime] = useState('');
+  const [email, setEmail] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+
+  // Optional, so blank is fine — but a typo is worth catching while they are here.
+  const emailOk = !email.trim() || /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email.trim());
 
   const onSubmit = async (e) => {
     e.preventDefault();
     if (!mode) return;
     if (mode === 'offline' && !center) return;
+    if (!emailOk) return;
 
     setSubmitting(true);
     setErrorMsg('');
@@ -72,6 +82,7 @@ export default function LeadDetailsForm({ lead, onComplete }) {
         name: lead?.name,
         mobile: lead?.mobile,
         formPosition: lead?.formPosition,
+        ...(email.trim() ? { email: email.trim() } : {}),
         ...details,
       },
       { recaptchaAction: 'lead_details' }
@@ -216,10 +227,34 @@ export default function LeadDetailsForm({ lead, onComplete }) {
         </div>
       </div>
 
+      {/* d) Email (optional) ------------------------------------------------ */}
+      <div className={styles.field}>
+        <label className={styles.fieldLabel} htmlFor={emailId}>
+          Email <span aria-hidden="true">(optional)</span>
+        </label>
+        <input
+          id={emailId}
+          type="email"
+          name="email"
+          autoComplete="email"
+          inputMode="email"
+          className={styles.input}
+          placeholder="you@gmail.com"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          aria-invalid={!emailOk || undefined}
+        />
+        {!emailOk && (
+          <div className={styles.softError} role="alert">
+            That email doesn&apos;t look right — check it, or leave it blank.
+          </div>
+        )}
+      </div>
+
       <button
         type="submit"
         className={styles.primaryBtn}
-        disabled={submitting || !mode || (mode === 'offline' && !center)}
+        disabled={submitting || !mode || (mode === 'offline' && !center) || !emailOk}
         aria-busy={submitting || undefined}
       >
         {submitting ? 'Saving…' : 'Confirm & continue'}

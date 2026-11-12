@@ -36,14 +36,18 @@ export const LEAD_FUNNEL_EVENT = 'bluetick:lead-captured';
 function buildUserData(detail) {
   const userData = {};
 
-  /* Indian numbers are stored as bare 10 digits across every form; Google
-     needs full E.164 (+91…) to match. Guard on exactly 10 digits so a
-     malformed value never produces a bad +91 prefix. */
-  const digits = String(detail?.mobile || '').replace(/\D/g, '');
-  if (digits.length === 10) userData.phone_number = `+91${digits}`;
+  /* Google needs full E.164 (+91…) to match. The same normalisation as the
+     CRM's upload (lib/stageRules.ts phoneKey), so the tag and the nightly
+     upload hash the same string: digits only, a trunk 0 or a leading 91
+     dropped, and what remains must be a 10-digit Indian mobile — anything else
+     is left out rather than sent malformed. */
+  const phone = indianMobile(detail?.mobile);
+  if (phone) userData.phone_number = phone;
 
-  const email = String(detail?.email || '').trim();
-  if (email) userData.email = email;
+  /* Trimmed and lower-cased. Google normalises too, but doing it here means
+     the tag and the CRM upload can never disagree about the address. */
+  const email = String(detail?.email || '').trim().toLowerCase();
+  if (/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/.test(email)) userData.email = email;
 
   /* "First Last" → {first_name, last_name}. Single-word names just set
      first_name. Both fields improve the Enhanced-Conversions match rate. */
@@ -56,6 +60,32 @@ function buildUserData(detail) {
   }
 
   return Object.keys(userData).length ? userData : undefined;
+}
+
+/** "+91" + 10 digits, or null. 9876543210, 09876543210 and +91 98765-43210 agree. */
+function indianMobile(raw) {
+  let digits = String(raw || '').replace(/\D/g, '').replace(/^0+/, '');
+  if (digits.length === 12 && digits.startsWith('91')) digits = digits.slice(2);
+  return /^[6-9]\d{9}$/.test(digits) ? `+91${digits}` : null;
+}
+
+/* Transaction ids already announced on this page. One confirmed submission is
+   one conversion: a second call for the same lead (a double-tapped button, a
+   re-render) pushes nothing. */
+const announced = new Set();
+
+/**
+ * The Order ID for the website conversion. The Bigin record id when the route
+ * returned one (it is unique per enquiry); otherwise a random id, which still
+ * makes each submission distinct.
+ */
+function transactionIdFor(detail) {
+  if (detail?.leadId) return `bt-${detail.leadId}`;
+  const rand =
+    typeof crypto !== 'undefined' && crypto.randomUUID
+      ? crypto.randomUUID()
+      : `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
+  return `bt-${rand}`;
 }
 
 /**
@@ -85,12 +115,27 @@ export function openLeadFunnel(detail) {
      (Google's recommended method) rather than scraped from the DOM, so it's
      immune to the dynamic useId() field IDs and works even after the form
      unmounts behind the details pop-up. */
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-    event: 'lead_captured',
-    form_position: detail?.formPosition || 'website',
-    user_data: buildUserData(detail),
-  });
+  /* Only ever called from a form's success branch (the lead is saved), so this
+     push IS the confirmed submission. GTM's website conversion fires on it
+     and nothing else, with `transaction_id` as its Order ID. */
+  const transactionId = transactionIdFor(detail);
+  if (!announced.has(transactionId)) {
+    announced.add(transactionId);
+    /* Tracking must never cost a lead: the enquiry is already saved, and a
+       broken dataLayer (another script replacing it) must not stop the
+       details pop-up below from opening. */
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'lead_captured',
+        form_position: detail?.formPosition || 'website',
+        transaction_id: transactionId,
+        user_data: buildUserData(detail),
+      });
+    } catch (e) {
+      console.error('lead_captured push failed', e);
+    }
+  }
 
   window.dispatchEvent(new CustomEvent(LEAD_FUNNEL_EVENT, { detail }));
 }
