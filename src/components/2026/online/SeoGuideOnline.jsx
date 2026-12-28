@@ -27,7 +27,7 @@ import styles from '../SeoGuide.module.css';
 
 const ITEMS = [
   {
-    q: 'What a digital marketing course online actually covers in 2026',
+    q: 'What a digital marketing course online actually covers in 2027',
     body: (
       <>
         <p>
@@ -337,7 +337,7 @@ const ITEMS = [
         <p>
           BlueTick Academy is a placement-first, AI-native provider of a live{' '}
           <strong>digital marketing course online</strong>, built for the way
-          companies hire in 2026. Three things set the experience apart:
+          companies hire in 2027. Three things set the experience apart:
         </p>
         <ul>
           <li><strong>Live, practitioner-led classes</strong> - trainers with 5–10 years of experience who are currently running campaigns, teaching in real time, not pre-recording videos.</li>
@@ -367,11 +367,11 @@ export default function SeoGuideOnline() {
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>Complete Guide</span>
           <h2 id="online-guide-heading" className={styles.heading}>
-            Digital Marketing Course Online - the complete 2026 guide
+            Digital Marketing Course Online - the complete 2027 guide
           </h2>
           <p className={styles.intro}>
             Everything you need to choose the right{' '}
-            <strong>digital marketing course online</strong> - what a 2026
+            <strong>digital marketing course online</strong> - what a 2027
             syllabus covers, what a live <strong>digital marketing online course</strong>{' '}
             should mean, whether <strong>online digital marketing courses</strong>{' '}
             are worth it for getting hired, how to pick the{' '}

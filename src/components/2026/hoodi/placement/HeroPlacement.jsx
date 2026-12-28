@@ -42,7 +42,7 @@ function CyanBadgeStars() {
 const CHIPS = [
   '3.2LPA to 22LPA range',
   'Avg ₹5.6 LPA Package',
-  'AI-Native 2026 Curriculum',
+  'AI-Native 2027 Curriculum',
   'Hoodi, Next to Hoodi Junction',
 ];
 

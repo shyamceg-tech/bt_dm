@@ -114,7 +114,7 @@ const STRUCTURED_DATA = {
       logo: { '@type': 'ImageObject', url: `${SITE}/img/logo.svg` },
       image: `${SITE}/img/near-me/Hoodi%2002.webp`,
       description:
-        "BlueTick Academy's Hoodi centre runs in-person digital marketing classes on ITPL Road, a one-minute walk from Hoodi Junction, with practitioner trainers, an AI-native 2026 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
+        "BlueTick Academy's Hoodi centre runs in-person digital marketing classes on ITPL Road, a one-minute walk from Hoodi Junction, with practitioner trainers, an AI-native 2027 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
       email: CAMPUS.email,
       telephone: CAMPUS.phone,
       priceRange: '₹₹',
@@ -304,7 +304,7 @@ export default function NearMePage() {
           id="cta-banner-2"
           variant="sunset"
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
-          title={<>Built for the way companies actually hire in <em>2026</em>.</>}
+          title={<>Built for the way companies actually hire in <em>2027</em>.</>}
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."
           meta={<><strong>WhatsApp the full syllabus</strong> &middot; No call required</>}
         >

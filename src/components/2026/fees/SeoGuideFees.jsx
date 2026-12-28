@@ -19,7 +19,7 @@ import styles from '../SeoGuide.module.css';
 
 const ITEMS = [
   {
-    q: 'How much does a digital marketing course cost in Bangalore? (2026 fees)',
+    q: 'How much does a digital marketing course cost in Bangalore? (2027 fees)',
     body: (
       <>
         <p>
@@ -352,12 +352,12 @@ export default function SeoGuideFees() {
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>Complete Fee Guide</span>
           <h2 id="fees-guide-heading" className={styles.heading}>
-            Digital marketing course fees in Bangalore — the complete 2026 guide
+            Digital marketing course fees in Bangalore — the complete 2027 guide
           </h2>
           <p className={styles.intro}>
             Everything you need to judge the{' '}
             <strong>digital marketing course fees in Bangalore</strong> &mdash; how
-            much a course actually costs in 2026, what is included, no-cost EMI and
+            much a course actually costs in 2027, what is included, no-cost EMI and
             scholarships, the fees-vs-salary ROI, and a checklist to compare any
             institute fairly. Below are the fee questions students ask us most before
             joining one of our digital marketing courses.

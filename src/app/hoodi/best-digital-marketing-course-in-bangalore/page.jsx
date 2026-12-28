@@ -125,7 +125,7 @@ const STRUCTURED_DATA = {
       logo: { '@type': 'ImageObject', url: `${SITE}/img/logo.svg` },
       image: `${SITE}/img/og-home.png`,
       description:
-        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing institute — ranked #1 by placement outcome. Practitioner trainers, an AI-native 2026 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
+        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing institute — ranked #1 by placement outcome. Practitioner trainers, an AI-native 2027 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
       email: CAMPUS.email,
       telephone: CAMPUS.phone,
       address: {
@@ -311,7 +311,7 @@ export default function BestCoursePage() {
           id="cta-banner-2"
           variant="sunset"
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
-          title={<>Built for the way companies actually hire in <em>2026</em>.</>}
+          title={<>Built for the way companies actually hire in <em>2027</em>.</>}
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."
           meta={<><strong>WhatsApp the full syllabus</strong> &middot; No call required</>}
         >

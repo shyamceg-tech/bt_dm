@@ -31,13 +31,13 @@ import styles from '@/components/2026/SeoGuide.module.css';
 
 const ITEMS = [
   {
-    q: 'What makes the best digital marketing course in Bangalore in 2026',
+    q: 'What makes the best digital marketing course in Bangalore in 2027',
     body: (
       <>
         <p>
           The phrase &ldquo;<strong>best digital marketing course in Bangalore</strong>&rdquo;
           gets printed on every banner in the city, so it&rsquo;s worth defining
-          what &ldquo;best&rdquo; should actually mean for you in 2026. It is not the
+          what &ldquo;best&rdquo; should actually mean for you in 2027. It is not the
           oldest brand, the biggest ad budget, or the longest list of modules. It
           is the program most likely to leave you genuinely hire-ready and placed.
         </p>
@@ -45,7 +45,7 @@ const ITEMS = [
         <ul>
           <li><strong>Proven placement</strong> &ndash; named alumni, real employers and verifiable LinkedIn profiles, not a bare percentage.</li>
           <li><strong>Practitioner trainers</strong> &ndash; people running live campaigns now, not full-time career trainers reading slides.</li>
-          <li><strong>A 2026 AI-native syllabus</strong> &ndash; generative-AI workflows built into every module, across 60+ tools and 25+ modules.</li>
+          <li><strong>A 2027 AI-native syllabus</strong> &ndash; generative-AI workflows built into every module, across 60+ tools and 25+ modules.</li>
           <li><strong>Real shipped work</strong> &ndash; three live projects and a portfolio, not just certificates.</li>
         </ul>
         <p>
@@ -98,7 +98,7 @@ const ITEMS = [
           <li><strong>Placement, proven:</strong> do they publish named alumni and employers, or just a slogan?</li>
           <li><strong>Who teaches:</strong> are trainers active practitioners, or career trainers?</li>
           <li><strong>Real projects:</strong> will you leave with shipped work and a portfolio?</li>
-          <li><strong>Curriculum freshness:</strong> does it include 2026 AI workflows?</li>
+          <li><strong>Curriculum freshness:</strong> does it include 2027 AI workflows?</li>
           <li><strong>Local hiring network:</strong> do they have active Bangalore hiring partners who interview their students?</li>
         </ul>
         <p>
@@ -331,7 +331,7 @@ const ITEMS = [
         <p>
           BlueTick Academy is a Bangalore-rooted, placement-first{' '}
           <strong>digital marketing institute in Bangalore</strong> built for the
-          way companies hire in 2026. Three things set the experience apart:
+          way companies hire in 2027. Three things set the experience apart:
         </p>
         <ul>
           <li><strong>Practitioner trainers</strong> with 5&ndash;12 years of experience who are running live campaigns now &mdash; you learn the current playbook, not last decade&rsquo;s.</li>
@@ -361,7 +361,7 @@ export default function SeoGuideBest() {
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>Complete Guide</span>
           <h2 id="seo-guide-heading" className={styles.heading}>
-            Best Digital Marketing Course in Bangalore: the complete 2026
+            Best Digital Marketing Course in Bangalore: the complete 2027
             buyer&rsquo;s guide
           </h2>
           <p className={styles.intro}>

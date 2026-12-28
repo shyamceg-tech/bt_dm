@@ -210,7 +210,7 @@ export const FAQS = [
 
 export const HERO = {
   // H1 (smaller eyebrow font, like the homepage). Kept as the exact head term.
-  h1: 'Know your Digital Marketing Course fees in Bangalore in 2026 – Placement-First',
+  h1: 'Know your Digital Marketing Course fees in Bangalore in 2027 – Placement-First',
   // The "Transparent fees" line that now sits below the course title.
   chip: 'Transparent fees · No-cost EMI · GST included',
   // Four short proof chips (homepage chip layout).
@@ -224,7 +224,7 @@ export const HERO = {
 
 export const META = {
   title:
-    'Digital Marketing Course Fees in Bangalore 2026 | BlueTick',
+    'Digital Marketing Course Fees in Bangalore 2027 | BlueTick',
   description:
     'Digital marketing course fees in Bangalore, shown upfront: PCP ₹50,150, PGCP ₹89,680, ELEVATE ₹1,35,000 (incl. GST). No-cost EMI from ₹5,000/month, scholarships, and the real salary ROI. No callback needed to see the price.',
   canonical:

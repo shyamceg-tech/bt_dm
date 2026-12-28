@@ -243,7 +243,7 @@ export default function OnlinePage() {
           id="cta-banner-2"
           variant="sunset"
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
-          title={<>Built for the way companies actually hire in <em>2026</em>.</>}
+          title={<>Built for the way companies actually hire in <em>2027</em>.</>}
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."
           meta={<><strong>WhatsApp the full syllabus</strong> &middot; No call required</>}
         >

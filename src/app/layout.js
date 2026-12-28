@@ -48,7 +48,7 @@ export const metadata = {
   metadataBase: new URL('https://bluetickacademy.com'),
   title: 'Digital Marketing Course in Bangalore | 100% Placement Record | BlueTick Academy',
   description:
-    "Bangalore's placement-first AI-powered Digital Marketing course. 100% placement. AI-native 2026 curriculum. 10,000+ alumni network in MNCs & Startups.",
+    "Bangalore's placement-first AI-powered Digital Marketing course. 100% placement. AI-native 2027 curriculum. 10,000+ alumni network in MNCs & Startups.",
   icons: {
     icon: '/icon.png',
   },

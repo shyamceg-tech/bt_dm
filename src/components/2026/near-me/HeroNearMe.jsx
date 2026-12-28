@@ -61,7 +61,7 @@ function CyanBadgeStars() {
    fits one line inside its pill (matches the homepage chip grid). */
 const CHIPS = [
   '100% Placement Record',
-  'AI-Native 2026 Curriculum',
+  'AI-Native 2027 Curriculum',
   'Rated 4.9 / 345+ honest reviews',
   'Practitioner Trainers, Small Batches',
 ];

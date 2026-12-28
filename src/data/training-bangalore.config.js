@@ -78,7 +78,7 @@ export const WHY_REASONS = [
   },
   {
     icon: 'spark',
-    title: 'AI-native 2026 syllabus',
+    title: 'AI-native 2027 syllabus',
     body: 'Every module is rebuilt around the AI tools recruiters now expect on day one &mdash; ChatGPT, Gemini, Claude, Midjourney, plus 50+ more. Most institutes still teach a 2025 SEO syllabus.',
     proof: '60+ tools across 25 modules',
   },
@@ -164,7 +164,7 @@ export const FAQS = [
   },
   {
     q: 'What will I actually learn in the training?',
-    a: 'The 2026 syllabus spans 25+ modules and 60+ tools, organised around the channels companies hire for: technical &amp; on-page SEO, Google Ads (Search, Display, Performance Max), Meta and YouTube ads, social and content, GA4 analytics and dashboards, and AI workflows (Custom GPTs, Midjourney creative pipelines, AI-assisted reporting). Every module ends in real work &mdash; live campaigns and graded projects, not just notes.',
+    a: 'The 2027 syllabus spans 25+ modules and 60+ tools, organised around the channels companies hire for: technical &amp; on-page SEO, Google Ads (Search, Display, Performance Max), Meta and YouTube ads, social and content, GA4 analytics and dashboards, and AI workflows (Custom GPTs, Midjourney creative pipelines, AI-assisted reporting). Every module ends in real work &mdash; live campaigns and graded projects, not just notes.',
   },
   {
     q: 'Who are the trainers at the institute?',
@@ -182,7 +182,7 @@ export const META = {
      value props live in the H1 kicker, meta description and body copy. */
   title: 'Digital Marketing Training in Bangalore | BlueTick Academy',
   description:
-    'Hands-on digital marketing training in Bangalore for freshers & career switchers. Live projects, AI-native 2026 syllabus, 100% placement record. Book a free demo class at BlueTick Academy.',
+    'Hands-on digital marketing training in Bangalore for freshers & career switchers. Live projects, AI-native 2027 syllabus, 100% placement record. Book a free demo class at BlueTick Academy.',
   canonical:
     'https://bluetickacademy.com/digital-marketing-training-in-bangalore/',
 };

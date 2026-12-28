@@ -42,7 +42,7 @@ export const META = {
   title:
     'Digital Marketing Course in Bangalore with Placement | BlueTick Academy',
   description:
-    'Digital marketing course in Bangalore with placement — 100% placement support, avg ₹5.6 LPA, 500+ hiring partners. Job-guarantee-backed, AI-native 2026 curriculum. Get placed or keep our support free until you are.',
+    'Digital marketing course in Bangalore with placement — 100% placement support, avg ₹5.6 LPA, 500+ hiring partners. Job-guarantee-backed, AI-native 2027 curriculum. Get placed or keep our support free until you are.',
   canonical: `${CANONICAL}/`,
   ogTitle:
     'Digital Marketing Course in Bangalore with Placement | BlueTick Academy',
@@ -103,7 +103,7 @@ export const PLACEMENT_PROCESS = [
   {
     step: '03',
     title: 'Interview engine: mocks, prep & recruiter intros',
-    body: 'Role-specific mock interviews, profile and resume reviews, and warm recruiter introductions. You walk into interviews having already rehearsed the exact questions Bangalore recruiters ask digital marketers in 2026.',
+    body: 'Role-specific mock interviews, profile and resume reviews, and warm recruiter introductions. You walk into interviews having already rehearsed the exact questions Bangalore recruiters ask digital marketers in 2027.',
   },
   {
     step: '04',
@@ -135,7 +135,7 @@ export const WHY_REASONS = [
   },
   {
     icon: 'spark',
-    title: 'AI-native 2026 curriculum recruiters now demand',
+    title: 'AI-native 2027 curriculum recruiters now demand',
     body: 'Every module is rebuilt around the AI tools hiring managers expect on day one — ChatGPT, Gemini, Claude, Midjourney and 50+ more. AI-fluent candidates clear the resume filter; 2025-syllabus graduates don’t.',
     proof: '50+ AI tools across 25 modules',
   },
@@ -193,7 +193,7 @@ export const COMPARISON_ROWS = [
   },
   {
     label: 'AI fluency (resume-filter)',
-    bluetick: '50+ AI tools - clears 2026 screens',
+    bluetick: '50+ AI tools - clears 2027 screens',
     competitor: '2–5 tools, often optional',
   },
 ];

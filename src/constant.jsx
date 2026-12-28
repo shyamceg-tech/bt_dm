@@ -925,7 +925,7 @@ export const accardiancontentfaq = [
         content: (
           <>
             <p>
-            In 2026, AI is non-negotiable. An AI-based Digital Marketing course teaches you how to use tools like Midjourney for design and ChatGPT for strategy, making you 10x faster and more efficient than a traditional marketer. This is why we teach 50+ AI tools in our curriculum.
+            In 2027, AI is non-negotiable. An AI-based Digital Marketing course teaches you how to use tools like Midjourney for design and ChatGPT for strategy, making you 10x faster and more efficient than a traditional marketer. This is why we teach 50+ AI tools in our curriculum.
           <br /><br />
             </p>
           </>
@@ -966,7 +966,7 @@ export const accardiancontentfaq = [
                 5-step roadmap:
               </strong> <br />
                * Enroll in a Top Digital Marketing Institute: Ensure the curriculum covers AI and Advanced Performance Marketing. <br />
-              * Master the 50+ AI Tools: Efficiency is your biggest competitive advantage in 2026.<br />
+              * Master the 50+ AI Tools: Efficiency is your biggest competitive advantage in 2027.<br />
               * Build a Live Portfolio: Complete the 10+ practical projects included in our course.<br />
               * Get Certified: Obtain industry-recognized certifications from Google, Hubspot, SEM Rush and Bluetick Academy.<br />
               * Leverage Placement Assistance: Use our network to land your dream job.<br /><br />

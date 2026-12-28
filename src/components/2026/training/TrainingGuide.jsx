@@ -51,11 +51,11 @@ const ITEMS = [
     ),
   },
   {
-    q: 'What you learn in digital marketing training in Bangalore (2026 syllabus)',
+    q: 'What you learn in digital marketing training in Bangalore (2027 syllabus)',
     body: (
       <>
         <p>
-          A results-driven 2026 syllabus spans roughly 25 modules and 60+ tools,
+          A results-driven 2027 syllabus spans roughly 25 modules and 60+ tools,
           organised around the channels companies hire for rather than around
           textbook chapters. At a strong training institute you should expect to
           go hands-on with:
@@ -121,7 +121,7 @@ const ITEMS = [
           <li><strong>Placement, proven:</strong> do they publish named alumni, employers and verifiable LinkedIn profiles - or just a percentage on a banner?</li>
           <li><strong>Who teaches:</strong> are trainers currently running live campaigns, or full-time career trainers teaching from slides?</li>
           <li><strong>Real projects:</strong> will you leave with shipped work and a portfolio, or only certificates?</li>
-          <li><strong>Curriculum freshness:</strong> does it include 2026 AI workflows, or last decade&rsquo;s playbook?</li>
+          <li><strong>Curriculum freshness:</strong> does it include 2027 AI workflows, or last decade&rsquo;s playbook?</li>
           <li><strong>Local hiring network:</strong> do they have active Bangalore hiring partners who actually interview their students?</li>
         </ul>
         <p>
@@ -301,7 +301,7 @@ const ITEMS = [
           <li><strong>Trusting unverifiable claims.</strong> &ldquo;100% placement&rdquo; means nothing without named alumni and LinkedIn profiles you can check yourself.</li>
           <li><strong>Ignoring who teaches.</strong> A famous brand name on the door doesn&rsquo;t help if the trainer hasn&rsquo;t run a real campaign in years.</li>
           <li><strong>Enrolling without sitting a class.</strong> Always take a free demo class first - an hour in the room tells you more than any brochure.</li>
-          <li><strong>Choosing an outdated syllabus.</strong> If AI workflows aren&rsquo;t built into the modules, you&rsquo;ll arrive at a 2026 interview prepared for 2023.</li>
+          <li><strong>Choosing an outdated syllabus.</strong> If AI workflows aren&rsquo;t built into the modules, you&rsquo;ll arrive at a 2027 interview prepared for 2023.</li>
         </ul>
         <p>
           A good{' '}
@@ -313,14 +313,14 @@ const ITEMS = [
     ),
   },
   {
-    q: 'Is digital marketing training worth it in 2026?',
+    q: 'Is digital marketing training worth it in 2027?',
     body: (
       <>
         <p>
           For the right person, yes - but the value is no longer in the
           information itself, which is free. The value is in structured practice,
           expert feedback, a portfolio and a hiring network you can&rsquo;t
-          assemble alone. The role has also changed: a 2026 digital marketer is
+          assemble alone. The role has also changed: a 2027 digital marketer is
           expected to ship campaigns three to five times faster using AI, and
           recruiters increasingly filter resumes by AI fluency. Training that
           still teaches a pre-AI syllabus sends you into interviews a step behind.
@@ -344,7 +344,7 @@ const ITEMS = [
         <p>
           BlueTick Academy is a Bangalore-rooted, placement-first{' '}
           <strong>digital marketing training institute in Bangalore</strong> built
-          for the way companies hire in 2026. Three things set the experience
+          for the way companies hire in 2027. Three things set the experience
           apart: practitioner trainers with 5&ndash;12 years of experience who are
           currently running live campaigns; an AI-native curriculum where
           generative-AI workflows are built into every module rather than bolted
@@ -376,11 +376,11 @@ export default function TrainingGuide() {
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>Complete Guide</span>
           <h2 id="seo-guide-heading" className={styles.heading}>
-            Digital Marketing Training in Bangalore - the complete 2026 guide
+            Digital Marketing Training in Bangalore - the complete 2027 guide
           </h2>
           <p className={styles.intro}>
             Everything you need to choose the right{' '}
-            <strong>digital marketing training in Bangalore</strong> - what a 2026
+            <strong>digital marketing training in Bangalore</strong> - what a 2027
             syllabus covers, how classroom and online{' '}
             <strong>digital marketing classes in Bangalore</strong> compare,
             realistic fees and salaries, how to pick the best{' '}

@@ -137,12 +137,12 @@ const ITEMS = [
     ),
   },
   {
-    q: 'What you learn in our digital marketing course (2026 syllabus)',
+    q: 'What you learn in our digital marketing course (2027 syllabus)',
     body: (
       <>
         <p>
           A strong <strong>digital marketing course near you</strong> should be
-          built around what employers actually hire for in 2026, taught hands-on
+          built around what employers actually hire for in 2027, taught hands-on
           in the room. Our syllabus spans the channels that matter:
         </p>
         <ul>
@@ -346,7 +346,7 @@ const ITEMS = [
         <p>
           BlueTick Academy is a Bangalore-rooted, placement-first{' '}
           <strong>digital marketing institute in Hoodi</strong>, built for the way
-          companies hire in 2026. The centre is a one-minute walk from Hoodi
+          companies hire in 2027. The centre is a one-minute walk from Hoodi
           Junction on ITPL Road, batches are capped so trainers can give you real
           attention, and the curriculum is AI-native rather than a dated SEO
           syllabus.

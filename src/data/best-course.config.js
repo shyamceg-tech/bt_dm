@@ -39,7 +39,7 @@ export const META = {
   // Description kept ≤160 chars so it shows in full; keyword + #1-by-placement
   // proof front-loaded for the snippet.
   description:
-    'Looking for the best digital marketing course in Bangalore? BlueTick ranks #1 by placement - 312 named alumni placed, AI-native 2026 curriculum, EMI options.',
+    'Looking for the best digital marketing course in Bangalore? BlueTick ranks #1 by placement - 312 named alumni placed, AI-native 2027 curriculum, EMI options.',
   ogTitle:
     'Best Digital Marketing Course in Bangalore | Ranked #1 by Placement | BlueTick',
   ogDescription:
@@ -60,7 +60,7 @@ export const HERO = {
   // Four highlight chips - proof-led, same chip design as the homepage.
   chips: [
     '100% Placement Record',
-    'AI-native 2026 curriculum',
+    'AI-native 2027 curriculum',
     'Trainers with 5-10 yrs exp',
     'Indiranagar, next to metro station',
   ],
@@ -83,7 +83,7 @@ export const RANKING = {
     },
     {
       icon: 'spark',
-      title: 'AI-native 2026 curriculum',
+      title: 'AI-native 2027 curriculum',
       body: 'Every module is rebuilt around the AI tools recruiters expect on day one. Most &ldquo;top 10&rdquo; syllabi still run a 2025 playbook.',
       proof: '60+ tools &middot; 25+ modules',
     },
@@ -175,7 +175,7 @@ export const COMPARISON = {
       self:     { mark: 'no',  text: 'None' },
     },
     {
-      criterion: 'AI-native 2026 curriculum',
+      criterion: 'AI-native 2027 curriculum',
       bluetick: { mark: 'yes', text: '60+ tools, quarterly updates' },
       others:   { mark: 'na',  text: 'Often a 2025 syllabus' },
       online:   { mark: 'na',  text: 'Slow to update' },
@@ -216,7 +216,7 @@ export const FAQS = [
   },
   {
     q: 'Q2. How do you compare to the &ldquo;top 10 digital marketing institutes in Bangalore with fees&rdquo; lists?',
-    a: 'Most &ldquo;top 10 digital marketing institutes in Bangalore with fees&rdquo; lists are paid directories, not audits &mdash; placement is ranked on adjectives, not evidence, and the fee column is often a guess. Run our comparison table instead: named placements, practitioner trainers, an AI-native 2026 syllabus, 3 live projects, 6-month support and published fees with EMI. Then ask the others the same questions.',
+    a: 'Most &ldquo;top 10 digital marketing institutes in Bangalore with fees&rdquo; lists are paid directories, not audits &mdash; placement is ranked on adjectives, not evidence, and the fee column is often a guess. Run our comparison table instead: named placements, practitioner trainers, an AI-native 2027 syllabus, 3 live projects, 6-month support and published fees with EMI. Then ask the others the same questions.',
   },
   {
     q: 'Q3. Is the 100% placement claim real?',

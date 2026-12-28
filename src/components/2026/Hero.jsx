@@ -78,7 +78,7 @@ function CyanBadgeStars() {
 /* ─── Chips data (4 highlights) ───────────────────────────────────────────── */
 const CHIPS = [
   '100% Placement Record',
-  'AI-Native 2026 Curriculum',
+  'AI-Native 2027 Curriculum',
   'Trainers with 5-10 yrs Exp',
   'Indiranagar, Next to Metro Station',
 ];

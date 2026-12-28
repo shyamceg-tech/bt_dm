@@ -115,7 +115,7 @@ const STRUCTURED_DATA = {
       logo: { '@type': 'ImageObject', url: `${SITE}/img/logo.svg` },
       image: `${SITE}/img/near-me/digital-marketing-classroom-indiranagar.webp`,
       description:
-        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing institute. Its Indiranagar centre runs in-person digital marketing classes a one-minute walk from Indiranagar Metro, with practitioner trainers, an AI-native 2026 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
+        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing institute. Its Indiranagar centre runs in-person digital marketing classes a one-minute walk from Indiranagar Metro, with practitioner trainers, an AI-native 2027 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
       email: CAMPUS.email,
       telephone: CAMPUS.phone,
       priceRange: '₹₹',
@@ -312,7 +312,7 @@ export default function NearMePage() {
           id="cta-banner-2"
           variant="sunset"
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
-          title={<>Built for the way companies actually hire in <em>2026</em>.</>}
+          title={<>Built for the way companies actually hire in <em>2027</em>.</>}
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."
           meta={<><strong>WhatsApp the full syllabus</strong> &middot; No call required</>}
         >

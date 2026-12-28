@@ -166,7 +166,7 @@ const STRUCTURED_DATA = {
       '@id': `${CANONICAL}#course`,
       name: 'Digital Marketing Course in Bangalore with Placement',
       description:
-        'A placement-first digital marketing course in Bangalore with 100% placement support, a 500+ hiring-partner network, live projects and an AI-native 2026 curriculum. Covers SEO, Google Ads, social media, performance marketing, analytics and generative-AI tools, with dedicated placement support until you are hired.',
+        'A placement-first digital marketing course in Bangalore with 100% placement support, a 500+ hiring-partner network, live projects and an AI-native 2027 curriculum. Covers SEO, Google Ads, social media, performance marketing, analytics and generative-AI tools, with dedicated placement support until you are hired.',
       provider: { '@id': `${SITE}/#organization` },
       inLanguage: 'en-IN',
       educationalLevel: 'Beginner to Advanced',
@@ -309,7 +309,7 @@ export default function PlacementBangalorePage() {
           id="cta-banner-2"
           variant="sunset"
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
-          title={<>Built for the way companies actually hire in <em>2026</em>.</>}
+          title={<>Built for the way companies actually hire in <em>2027</em>.</>}
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."
           meta={<><strong>WhatsApp the full syllabus</strong> &middot; No call required</>}
         >

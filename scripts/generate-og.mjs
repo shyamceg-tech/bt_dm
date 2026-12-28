@@ -43,7 +43,7 @@ const HTML = `<!doctype html><html><head><meta charset="utf-8"><style>
     </div>
     <div class="chips">
       <div class="chip">100% Placement Record</div>
-      <div class="chip">AI-Native 2026 Curriculum</div>
+      <div class="chip">AI-Native 2027 Curriculum</div>
       <div class="chip">10,000+ Alumni</div>
     </div>
   </div>

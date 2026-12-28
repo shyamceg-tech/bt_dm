@@ -88,7 +88,7 @@ export const metadata = {
     title:
       'Digital Marketing Course in Bangalore | 100% Placement Record | BlueTick Academy',
     description:
-      "Bangalore's placement-first AI-powered Digital Marketing course. 100% placement. AI-native 2026 curriculum. 10,000+ alumni network in MNCs & Startups.",
+      "Bangalore's placement-first AI-powered Digital Marketing course. 100% placement. AI-native 2027 curriculum. 10,000+ alumni network in MNCs & Startups.",
     url: '/',
     siteName: 'BlueTick Academy',
     locale: 'en_IN',
@@ -100,7 +100,7 @@ export const metadata = {
     title:
       'Digital Marketing Course in Bangalore | 100% Placement | BlueTick Academy',
     description:
-      "Bangalore's placement-first, AI-powered digital marketing course. 100% placement record, AI-native 2026 curriculum, 10,000+ alumni.",
+      "Bangalore's placement-first, AI-powered digital marketing course. 100% placement record, AI-native 2027 curriculum, 10,000+ alumni.",
     images: ['/img/og-home.png'],
   },
 };
@@ -127,7 +127,7 @@ const STRUCTURED_DATA = {
       logo: { '@type': 'ImageObject', url: `${SITE}/img/logo.svg` },
       image: `${SITE}/img/og-home.png`,
       description:
-        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing institute. Practitioner trainers, an AI-native 2026 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
+        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing institute. Practitioner trainers, an AI-native 2027 curriculum, a 100% placement record and 10,000+ alumni across MNCs and startups.",
       email: CAMPUS.email,
       telephone: CAMPUS.phone,
       address: {
@@ -326,7 +326,7 @@ export default function HomePage() {
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
           title={
             <>
-              Built for the way companies actually hire in <em>2026</em>.
+              Built for the way companies actually hire in <em>2027</em>.
             </>
           }
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."

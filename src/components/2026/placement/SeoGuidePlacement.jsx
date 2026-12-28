@@ -245,11 +245,11 @@ const ITEMS = [
     ),
   },
   {
-    q: 'Why an AI-native curriculum decides whether you get placed in 2026',
+    q: 'Why an AI-native curriculum decides whether you get placed in 2027',
     body: (
       <>
         <p>
-          A point many placement seekers miss: in 2026, AI fluency is often the
+          A point many placement seekers miss: in 2027, AI fluency is often the
           first filter recruiters apply to digital marketing resumes. A{' '}
           <strong>digital marketing course in Bangalore with placement</strong>{' '}
           that still teaches a 2025 SEO-and-SEM syllabus is, in effect, preparing
@@ -351,12 +351,12 @@ const ITEMS = [
           which program is genuinely built around the offer letter. BlueTick is a
           Bangalore-rooted, placement-first{' '}
           <strong>digital marketing course in Bangalore with placement</strong>{' '}
-          designed for the way companies hire in 2026. Three things set it apart:
+          designed for the way companies hire in 2027. Three things set it apart:
         </p>
         <ul>
           <li><strong>A written, verifiable placement commitment</strong> — job-assurance terms you read before you pay, 100% placement support across the last four batches, and named alumni you can check.</li>
           <li><strong>A 500+ partner hiring network</strong> — warm recruiter introductions, not a job board, backed by nine years of Bangalore relationships.</li>
-          <li><strong>An AI-native, project-led curriculum</strong> — 50+ AI tools, three live projects and 12 certifications, so your portfolio clears the 2026 resume filter.</li>
+          <li><strong>An AI-native, project-led curriculum</strong> — 50+ AI tools, three live projects and 12 certifications, so your portfolio clears the 2027 resume filter.</li>
         </ul>
         <p>
           You can visit a live class before enrolling and speak to a recent
@@ -381,7 +381,7 @@ export default function SeoGuidePlacement() {
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>Complete Placement Guide</span>
           <h2 id="seo-guide-placement-heading" className={styles.heading}>
-            Digital Marketing Course in Bangalore with Placement — the complete 2026 guide
+            Digital Marketing Course in Bangalore with Placement — the complete 2027 guide
           </h2>
           <p className={styles.intro}>
             Everything a job seeker needs to choose a{' '}

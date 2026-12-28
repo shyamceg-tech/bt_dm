@@ -116,7 +116,7 @@ const STRUCTURED_DATA = {
       logo: { '@type': 'ImageObject', url: `${SITE}/img/logo.svg` },
       image: `${SITE}/img/og-home.png`,
       description:
-        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing training institute. Practitioner trainers, an AI-native 2026 syllabus, hands-on training on live campaigns, a 100% placement record and 10,000+ alumni across MNCs and startups.",
+        "BlueTick Academy is Bangalore's placement-first, AI-powered digital marketing training institute. Practitioner trainers, an AI-native 2027 syllabus, hands-on training on live campaigns, a 100% placement record and 10,000+ alumni across MNCs and startups.",
       email: CAMPUS.email,
       telephone: CAMPUS.phone,
       address: {
@@ -173,7 +173,7 @@ const STRUCTURED_DATA = {
       '@id': `${META.canonical}#course`,
       name: 'Digital Marketing Training in Bangalore',
       description:
-        'Hands-on, placement-focused digital marketing training in Bangalore. Live campaigns on real budgets, 60+ tools, an AI-native 2026 syllabus, 3 portfolio projects, 12 certifications and a 100% placement record. Classroom batches at the Hoodi campus plus weekend and hybrid options.',
+        'Hands-on, placement-focused digital marketing training in Bangalore. Live campaigns on real budgets, 60+ tools, an AI-native 2027 syllabus, 3 portfolio projects, 12 certifications and a 100% placement record. Classroom batches at the Hoodi campus plus weekend and hybrid options.',
       provider: { '@id': `${SITE}/#organization` },
       url: META.canonical,
       inLanguage: 'en-IN',
@@ -318,7 +318,7 @@ export default function TrainingBangalorePage() {
           eyebrow={<><IconCheckCircle />Curriculum that gets you hired</>}
           title={
             <>
-              Built for the way companies actually hire in <em>2026</em>.
+              Built for the way companies actually hire in <em>2027</em>.
             </>
           }
           sub="25+ modules. 60+ tools. 3 shipped portfolio projects. One direction: your dream job."

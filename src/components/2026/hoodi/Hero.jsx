@@ -62,7 +62,7 @@ function CyanBadgeStars() {
 /* ─── Chips data (4 highlights) — Hoodi location swapped in ────────────────── */
 const CHIPS = [
   '100% Placement Record',
-  'AI-Native 2026 Curriculum',
+  'AI-Native 2027 Curriculum',
   'Trainers with 5-10 yrs Exp',
   'Hoodi, Next to Hoodi Junction',
 ];

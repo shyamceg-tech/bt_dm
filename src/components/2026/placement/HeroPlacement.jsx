@@ -53,7 +53,7 @@ function CyanBadgeStars() {
 const CHIPS = [
   '3.2LPA to 22LPA range',
   'Avg ₹5.6 LPA Package',
-  'AI-Native 2026 Curriculum',
+  'AI-Native 2027 Curriculum',
   'Indiranagar, Next to Metro Station',
 ];
 

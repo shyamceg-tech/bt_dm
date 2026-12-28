@@ -284,7 +284,7 @@ const PGCP_MODULES = [
     bullets: [
       'Technical SEO deep-dive and crawl budget management',
       'Advanced backlinking - digital PR and link acquisition at scale',
-      'AEO, GEO, AIO, SXO - the complete AI search stack for 2026',
+      'AEO, GEO, AIO, SXO - the complete AI search stack for 2027',
       'Competitor backlink analysis and gap strategy',
       'SEO audit lab - full site teardown and roadmap building',
       'SEO ROI calculation and client reporting',

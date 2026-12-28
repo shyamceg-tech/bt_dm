@@ -24,12 +24,12 @@ import styles from '@/components/2026/SeoGuide.module.css';
 
 const ITEMS = [
   {
-    q: 'What you learn in a digital marketing course in Bangalore (2026 syllabus)',
+    q: 'What you learn in a digital marketing course in Bangalore (2027 syllabus)',
     body: (
       <>
         <p>
           A modern <strong>digital marketing course in Bangalore</strong> should
-          go well beyond theory. At BlueTick Academy the 2026 syllabus spans
+          go well beyond theory. At BlueTick Academy the 2027 syllabus spans
           25+ modules and 60+ tools, organised around the channels companies
           actually hire for:
         </p>
@@ -62,7 +62,7 @@ const ITEMS = [
           <li><strong>Placement, proven:</strong> do they publish named alumni, employers and LinkedIn profiles you can verify - or just a percentage?</li>
           <li><strong>Who teaches:</strong> are trainers currently running live campaigns, or full-time career trainers teaching from slides?</li>
           <li><strong>Real projects:</strong> will you leave with shipped work and a portfolio, or only certificates?</li>
-          <li><strong>Curriculum freshness:</strong> does it include 2026 AI workflows, or last decade&rsquo;s playbook?</li>
+          <li><strong>Curriculum freshness:</strong> does it include 2027 AI workflows, or last decade&rsquo;s playbook?</li>
           <li><strong>Local hiring network:</strong> do they have active Bangalore hiring partners who interview their students?</li>
         </ul>
         <p>
@@ -328,7 +328,7 @@ const ITEMS = [
         <p>
           BlueTick Academy is a Bangalore-rooted, placement-first{' '}
           <strong>digital marketing institute in Bangalore</strong> built for the
-          way companies hire in 2026. Three things set the experience apart:
+          way companies hire in 2027. Three things set the experience apart:
         </p>
         <ul>
           <li><strong>Practitioner trainers</strong> with 5–10 years of experience who are currently running live campaigns - you learn the current playbook, not last decade&rsquo;s.</li>
@@ -358,11 +358,11 @@ export default function SeoGuide() {
         <header className={styles.head} data-reveal>
           <span className={styles.eyebrow}>Complete Guide</span>
           <h2 id="seo-guide-heading" className={styles.heading}>
-            Digital Marketing Course in Bangalore - the complete 2026 guide
+            Digital Marketing Course in Bangalore - the complete 2027 guide
           </h2>
           <p className={styles.intro}>
             Everything you need to choose the right{' '}
-            <strong>digital marketing course in Bangalore</strong> - what a 2026
+            <strong>digital marketing course in Bangalore</strong> - what a 2027
             syllabus covers, how to pick the best{' '}
             <strong>digital marketing institute in Bangalore</strong>, realistic
             fees and salaries, online vs classroom{' '}

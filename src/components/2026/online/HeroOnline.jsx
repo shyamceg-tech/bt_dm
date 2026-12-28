@@ -52,7 +52,7 @@ function CyanBadgeStars() {
 /* Benefit chips (4 highlights) — online-tuned, short enough to fit the boxes. */
 const CHIPS = [
   '100% Placement Support',
-  'AI-Native 2026 Curriculum',
+  'AI-Native 2027 Curriculum',
   'Live, Instructor-Led Classes',
   'Every Session Recorded',
 ];
